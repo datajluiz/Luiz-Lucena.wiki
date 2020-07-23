@@ -1,0 +1,1 @@
+[LinkedIn](https://www.linkedin.com/in/joseluizlucenaalves/) [Medium](https://https://medium.com/@eng.zeluiz) [Github](https://github.com/datajluiz)
